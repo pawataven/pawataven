@@ -12,7 +12,7 @@
 
 I am a software engineer who designs and builds complete software products, from web applications and back-office systems to APIs, mobile apps and hardware integrations. I care about reliable architecture, maintainable code and a good experience for the people who use it.
 
-🚀 Currently building my own startup.
+🚀 Currently building **[SOFT Z](https://softzdigital.vercel.app)**, my startup that creates websites and business software, either custom-built or ready to rent.
 
 <img src="https://komarev.com/ghpvc/?username=pawataven&label=Profile%20Views&color=1E6FD9&style=flat" />
 
