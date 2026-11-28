@@ -22,12 +22,6 @@ I am a software engineer who designs and builds complete software products, from
   <img src="https://skillicons.dev/icons?i=vue,nuxtjs,astro,ts,js,html,css,flutter,dart,firebase,arduino,cpp,vercel,git" />
 </p>
 
-## 📈 Activity
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=pawataven&theme=tokyonight&hide_border=true" />
-</p>
-
 ## 🔥 Mindset
 
 > Building something people will love. 🌱💻<br>
