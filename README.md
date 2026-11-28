@@ -25,19 +25,6 @@ I am a software engineer who designs and builds complete software products, from
   <img src="https://skillicons.dev/icons?i=vue,nuxtjs,astro,ts,js,html,css,flutter,dart,firebase,arduino,cpp,vercel,git" />
 </p>
 
-## 🚧 Recent Builds
-
-| Project | Stack | Live |
-| --- | --- | --- |
-| [Softz-Web](https://github.com/pawataven/Softz-Web) | TypeScript | [softzdigital.vercel.app](https://softzdigital.vercel.app) |
-| [Noir-Cars](https://github.com/pawataven/Noir-Cars) | JavaScript | [noir-cars-rho.vercel.app](https://noir-cars-rho.vercel.app) |
-| [Shogun-Coffee](https://github.com/pawataven/Shogun-Coffee) | HTML | [shogun-coffee.vercel.app](https://shogun-coffee.vercel.app) |
-| [Stagecraft-Web](https://github.com/pawataven/Stagecraft-Web) | JavaScript | [stagecraft-pearl.vercel.app](https://stagecraft-pearl.vercel.app) |
-| [SunsunPrint-Web](https://github.com/pawataven/SunsunPrint-Web) | Vue | [sunsunprint.vercel.app](https://sunsunprint.vercel.app) |
-| [Flourist-project](https://github.com/pawataven/Flourist-project) | Astro | [flourist-matchahouse.vercel.app](https://flourist-matchahouse.vercel.app) |
-| [the-sis-web](https://github.com/pawataven/the-sis-web) | Vue | [the-sis-web.vercel.app](https://the-sis-web.vercel.app) |
-| [photoautomat-camera](https://github.com/pawataven/photoautomat-camera) | Flutter | — |
-
 ## 📈 Activity
 
 <p align="center">
