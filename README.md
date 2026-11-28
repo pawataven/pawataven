@@ -1,7 +1,7 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:E100FF&height=200&section=header&text=Pawat%20Wantrong&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Web%20Developer&descAlignY=58&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:E100FF&height=200&section=header&text=ARPAO%20DEV&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Web%20Developer&descAlignY=58&animation=fadeIn" width="100%" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=800&color=C77DFF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B+I'm+Pawat;Vue+%E2%80%A2+Nuxt+%E2%80%A2+Astro+%E2%80%A2+TypeScript;Flutter+apps+%26+Arduino+on+the+side;Building+something+people+will+love+%F0%9F%8C%B1%F0%9F%92%BB" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=800&color=C77DFF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B+I'm+Arpao;Vue+%E2%80%A2+Nuxt+%E2%80%A2+Astro+%E2%80%A2+TypeScript;Flutter+apps+%26+Arduino+on+the+side;Building+something+people+will+love+%F0%9F%8C%B1%F0%9F%92%BB" />
 </p>
 
 <h3 align="center">🚀 Design • Build • Ship • Repeat</h3>
@@ -17,7 +17,7 @@
 - ▲ Everything ships to Vercel
 
 ```js
-const pawat = {
+const arpao = {
   role:      "Web Developer",
   web:       ["Vue", "Nuxt", "Astro", "TypeScript"],
   mobile:    ["Flutter", "Dart", "Firebase"],
