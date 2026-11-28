@@ -8,23 +8,13 @@
 
 ---
 
-## ⚡ About Me
+## 👤 About Me
 
-- 💻 Web developer building websites for real shops and brands
-- 🧩 Front end with Vue, Nuxt and Astro; back ends and APIs in TypeScript
-- 📱 Mobile apps with Flutter + Firebase
-- 🔌 Hardware tinkering with Arduino and C++ (solar projects)
-- ▲ Everything ships to Vercel
+I am a web developer focused on building modern, responsive and maintainable web applications. I work across the front end and back end, with a strong interest in clean design and good user experience.
 
-```js
-const arpao = {
-  role:      "Web Developer",
-  web:       ["Vue", "Nuxt", "Astro", "TypeScript"],
-  mobile:    ["Flutter", "Dart", "Firebase"],
-  hardware:  ["Arduino", "C++"],
-  building:  "something people will love 🌱💻",
-};
-```
+- **Focus:** Web application development
+- **Front end:** Vue, Nuxt, Astro, TypeScript
+- **Also experienced with:** Flutter, Firebase, Arduino (C++)
 
 <img src="https://komarev.com/ghpvc/?username=pawataven&label=Profile%20Views&color=1E6FD9&style=flat" />
 
