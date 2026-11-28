@@ -12,7 +12,7 @@
 
 I am a software engineer who designs and builds complete software products, from web applications and back-office systems to APIs, mobile apps and hardware integrations. I care about reliable architecture, maintainable code and a good experience for the people who use it.
 
-- **Focus:** Full-stack software engineering
+🚀 Currently building my own startup.
 
 <img src="https://komarev.com/ghpvc/?username=pawataven&label=Profile%20Views&color=1E6FD9&style=flat" />
 
@@ -27,14 +27,10 @@ I am a software engineer who designs and builds complete software products, from
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=pawataven&theme=tokyonight&hide_border=true" />
 </p>
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=pawataven&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pawataven&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
 
 ## 🔥 Mindset
 
-> Building something people will love. 🌱💻
+> Building something people will love. 🌱💻<br>
 > Ship it, then make it better.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3D91,50:1E6FD9,100:38BDF8&height=100&section=footer" width="100%" />
